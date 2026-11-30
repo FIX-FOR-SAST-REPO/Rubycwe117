@@ -21,7 +21,6 @@ def redirect_user
   redirect_to params[:url]  # Attacker can inject CRLF: "\r\nSet-Cookie: admin=true"
 end
 ```
-
 ### Example 2: Session Token in Header (VULNERABLE)
 **File:** `app/controllers/example2_controller.rb`
 
